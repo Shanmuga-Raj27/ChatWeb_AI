@@ -16,13 +16,13 @@ from app.services.gemini import create_agent_chat, run_chat_turn
 
 # Configure Streamlit page metadata and layout
 st.set_page_config(
-    page_title="Wassup AI",
+    page_title="ChatWeb AI",
     page_icon="🌐",
     layout="wide"
 )
 
 # Header Section
-st.title("🌐 Wassup AI")
+st.title("🌐 ChatWeb AI")
 st.caption("Web Agent Search, Scrape & Understand Pages")
 
 # Sidebar Configuration and Debugging Controls

@@ -1,10 +1,10 @@
-# 🌐 Wassup AI
+# 🌐 ChatWeb AI
 
 **Web Agent Search, Scrape & Understand Pages**
 
-Wassup AI is a fast, friendly AI assistant that doesn't just rely on static memory—it searches the live web, reads full web pages, and gives you clear, source-cited answers.
+ChatWeb AI is a fast, friendly AI assistant that doesn't just rely on static memory—it searches the live web, reads full web pages, and gives you clear, source-cited answers.
 
-🚀 **Live Demo:** [https://wassupai.streamlit.app/](https://wassupai.streamlit.app/)
+🚀 **Live Demo:** [https://chatwebai.streamlit.app/](https://chatwebai.streamlit.app/)
 
 ---
 
@@ -30,7 +30,7 @@ Wassup AI is a fast, friendly AI assistant that doesn't just rely on static memo
 
 ## ⚙️ How It Works
 
-Instead of searching blindly on every message, Wassup AI acts as a smart router in a multi-turn loop:
+Instead of searching blindly on every message, ChatWeb AI acts as a smart router in a multi-turn loop:
 
 ```mermaid
 flowchart TD

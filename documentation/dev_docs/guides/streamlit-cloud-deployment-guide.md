@@ -1,6 +1,6 @@
-# Deploying Wassup AI to Streamlit Community Cloud (Free, No Credit Card)
+# Deploying ChatWeb AI to Streamlit Community Cloud (Free, No Credit Card)
 
-A simple step-by-step guide to deploy your **Wassup AI** Streamlit app (`backend/streamlit/stream_app.py`) to **Streamlit Community Cloud** for free without a credit card.
+A simple step-by-step guide to deploy your **ChatWeb AI** Streamlit app (`backend/streamlit/stream_app.py`) to **Streamlit Community Cloud** for free without a credit card.
 
 ## Step 1: Create `backend/streamlit/requirements.txt`
 
@@ -39,10 +39,10 @@ python-dotenv>=1.2.4
 
 1. Click **Create app**
 2. Fill in the deployment form:
-   - **Repository:** `<your-github-username>/Wassup_AI`
+   - **Repository:** `<your-github-username>/ChatWeb_AI`
    - **Branch:** `main` *(or your active branch)*
    - **Main file path:** `backend/streamlit/stream_app.py`
-   - **App URL (optional):** Choose a custom subdomain like `wassupai.streamlit.app`.
+   - **App URL (optional):** Choose a custom subdomain like `chatwebai.streamlit.app`.
 
 ---
 
@@ -62,7 +62,7 @@ Your app reads `GEMINI_API_KEY` from environment variables in `backend/app/core/
 ## Step 6: Deploy & Test
 
 1. Click **Deploy!**.
-2. Watch the build logs—Streamlit Cloud will detect `backend/streamlit/requirements.txt`, install the 5 packages, and launch **Wassup AI** in about 1–2 minutes.
+2. Watch the build logs—Streamlit Cloud will detect `backend/streamlit/requirements.txt`, install the 5 packages, and launch **ChatWeb AI** in about 1–2 minutes.
 3. Once live at `https://<your-app-name>.streamlit.app`, test:
    - A greeting (`"Hi"`) $\rightarrow$ Instant direct reply.
    - A live question (`"Latest Python release"`) $\rightarrow$ `Searched DDGS (Text)...`.
