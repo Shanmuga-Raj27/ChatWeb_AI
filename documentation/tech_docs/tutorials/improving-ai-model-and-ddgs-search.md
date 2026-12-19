@@ -226,4 +226,4 @@ Rather than relying on search engine summaries alone, future architecture can sp
 * **Reliability:** Automated HTTP retry options (`HttpRetryOptions`) with exponential backoff recover from transient rate limits and network drops without crashing.
 * **Two-Turn Tool Calling:** Turn 1 generates the tool query; Turn 2 submits web results back to the **AI model** to write the grounded answer.
 * **Search Fallbacks:** Chaining search backends (`duckduckgo -> yahoo -> brave`) and increasing timeouts (`timeout=8`) prevents scraper blocks from failing queries.
-* **Dynamic Domain Selection:** Using prompt-guided `site:` operators or tool parameters lets the **AI model** decide which authoritative domains to target dynamically for any question.
+* **Dynamic Domain Selection:** Using prompt-guided `site:` operators or tool parameters lets the **AI model** decide which authoritative domains to target dynamically for any questions.
